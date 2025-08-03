@@ -1,0 +1,305 @@
+{
+  "common": {
+    "search": "搜尋",
+    "submit": "提交",
+    "cancel": "取消",
+    "save": "儲存",
+    "edit": "編輯",
+    "delete": "刪除",
+    "copy": "複製",
+    "download": "下載",
+    "upload": "上傳",
+    "loading": "載入中...",
+    "error": "錯誤",
+    "success": "成功",
+    "warning": "警告",
+    "info": "資訊",
+    "confirm": "確認",
+    "back": "返回",
+    "next": "下一步",
+    "previous": "上一步",
+    "close": "關閉",
+    "view": "查看",
+    "share": "分享",
+    "all": "全部",
+    "sort_by": "排序方式",
+    "select_category": "選擇分類",
+    "showing_results": "顯示 {{current}} / {{total}} 個結果"
+  },
+  "header": {
+    "title": "API Hub",
+    "search_placeholder": "搜尋 API...",
+    "register_api": "註冊 API",
+    "login": "登入",
+    "signup": "註冊",
+    "profile": "個人資料",
+    "settings": "設定",
+    "logout": "登出",
+    "notifications": "通知",
+    "favorites": "我的收藏",
+    "language": "語言"
+  },
+  "notifications": {
+    "title": "通知中心",
+    "view_all": "查看全部通知",
+    "mark_as_read": "標記為已讀",
+    "mark_all_as_read": "全部標記為已讀",
+    "clear_all": "清除全部通知",
+    "no_notifications": "暫無通知",
+    "total": "總通知數",
+    "unread": "未讀通知",
+    "read": "已讀通知",
+    "categories": {
+      "all": "全部",
+      "system": "系統通知",
+      "update": "更新通知",
+      "billing": "帳務通知",
+      "feature": "功能通知"
+    }
+  },
+  "search": {
+    "hero_title": "發現完美的 API",
+    "hero_subtitle": "數千個高品質 API 等你探索，即時測試，快速整合",
+    "popular_searches": "熱門搜尋：",
+    "search_results": "搜尋結果：",
+    "found_results": "找到 {{count}} 個相關 API",
+    "no_results": "沒有找到符合條件的 API",
+    "try_different": "嘗試調整搜尋關鍵字或篩選條件",
+    "sort_by": "排序：",
+    "relevance": "相關性",
+    "rating_desc": "評分 ↓",
+    "rating_asc": "評分 ↑",
+    "downloads_desc": "下載量 ↓", 
+    "downloads_asc": "下載量 ↑",
+    "favorites_desc": "收藏數 ↓",
+    "name_asc": "名稱 A-Z"
+  },
+  "features": {
+    "rich_apis": "豐富的 API 庫",
+    "rich_apis_desc": "涵蓋各個領域的高品質 API，滿足不同開發需求",
+    "instant_test": "即時測試",
+    "instant_test_desc": "在線測試 API 功能，無需編寫代碼即可驗證效果",
+    "secure_reliable": "安全可靠",
+    "secure_reliable_desc": "所有 API 都經過嚴格審核，確保安全性和穩定性",
+    "detailed_docs": "詳細文檔",
+    "detailed_docs_desc": "完整的 API 文檔和使用範例，快速上手"
+  },
+  "stats": {
+    "apis": "精選 API",
+    "developers": "開發者使用", 
+    "uptime": "服務可用性"
+  },
+  "filters": {
+    "title": "篩選條件",
+    "category": "分類",
+    "protocol": "協議",
+    "auth": "認證",
+    "pricing": "定價",
+    "rating": "評分",
+    "reset": "重置篩選",
+    "active_filters": "已選擇 {{count}} 個篩選條件"
+  },
+  "api": {
+    "view_details": "查看詳情",
+    "add_favorite": "加入收藏",
+    "remove_favorite": "移除收藏",
+    "test_api": "測試 API",
+    "download_count": "{{count}} 次下載",
+    "favorite_count": "{{count}} 人收藏",
+    "rating": "評分",
+    "free": "免費",
+    "freemium": "免費增值",
+    "paid": "付費",
+    "provider": "提供者",
+    "verified": "已驗證",
+    "endpoints": "端點",
+    "updated": "更新於",
+    "created": "建立於"
+  },
+  "detail": {
+    "overview": "概覽",
+    "documentation": "文檔",
+    "testing": "測試",
+    "examples": "範例",
+    "pricing": "定價",
+    "reviews": "評論",
+    "basic_info": "基本資訊",
+    "technical_specs": "技術規格",
+    "provider_info": "提供者資訊",
+    "try_it": "試用",
+    "copy_code": "複製代碼",
+    "send_request": "發送請求",
+    "request_config": "請求配置",
+    "response_result": "響應結果",
+    "auth_setup": "認證設置",
+    "parameters": "參數",
+    "headers": "標頭",
+    "body": "請求體"
+  },
+  "register": {
+    "title": "註冊您的 API",
+    "subtitle": "將您的 API 添加到我們的平台，讓更多開發者發現和使用",
+    "basic_info": "基本信息",
+    "technical_specs": "技術規格", 
+    "provider_info": "提供者信息",
+    "publish_settings": "發布設置",
+    "step_indicator": "步驟 {{current}} / {{total}}",
+    "api_name": "API 名稱",
+    "version": "版本",
+    "category": "分類",
+    "short_description": "簡短描述",
+    "full_description": "詳細描述",
+    "tags": "標籤",
+    "protocol": "協議類型",
+    "base_url": "基礎 URL",
+    "auth_type": "認證方式",
+    "rate_limit": "速率限制",
+    "company_name": "公司名稱",
+    "contact_email": "聯絡郵箱",
+    "support_url": "技術支援 URL",
+    "terms_url": "服務條款 URL",
+    "privacy_url": "隱私政策 URL",
+    "pricing_model": "定價模式",
+    "free_quota": "免費額度",
+    "public_api": "公開發布",
+    "private_api": "私有 API",
+    "submit_registration": "提交註冊"
+  },
+  "categories": {
+    "authentication": "認證授權",
+    "data-management": "數據管理",
+    "ai-ml": "人工智能/機器學習",
+    "payment": "支付處理",
+    "social-media": "社交媒體",
+    "communication": "通訊服務",
+    "utilities": "實用工具",
+    "other": "其他"
+  },
+  "footer": {
+    "copyright": "© 2024 API Hub. 保留所有權利。"
+  },
+  "error": {
+    "page_not_found": "頁面未找到",
+    "server_error": "伺服器錯誤",
+    "network_error": "網路錯誤",
+    "loading_failed": "載入失敗",
+    "try_again": "重試"
+  },
+  "validation": {
+    "required": "此欄位為必填",
+    "email_invalid": "請輸入有效的郵箱地址",
+    "url_invalid": "請輸入有效的 URL",
+    "min_length": "最少需要 {{min}} 個字符",
+    "max_length": "最多只能輸入 {{max}} 個字符"
+  },
+  "settings": {
+    "title": "設置",
+    "subtitle": "管理您的帳戶設定、偏好和隱私選項",
+    "profile": "個人資料",
+    "localization": "語言和地區",
+    "appearance": "外觀設定",
+    "notifications": "通知設定",
+    "privacy": "隱私設定",
+    "api_preferences": "API 偏好設定",
+    "theme_mode": "主題模式",
+    "save_success": "設定已保存",
+    "save_failed": "保存失敗，請重試"
+  },
+  "theme": {
+    "light": "淺色",
+    "dark": "深色",
+    "auto": "自動"
+  },
+  "timezone": {
+    "taipei": "台北 (GMT+8)",
+    "shanghai": "上海 (GMT+8)",
+    "tokyo": "東京 (GMT+9)",
+    "new_york": "紐約 (GMT-5)",
+    "london": "倫敦 (GMT+0)"
+  },
+  "profile": {
+    "title": "個人資料",
+    "overview": "總覽",
+    "my_apis": "我的 API",
+    "edit_profile": "編輯個人資料",
+    "joined_date": "加入於",
+    "change_avatar": "更換頭像",
+    "username": "用戶名",
+    "email": "電子郵件",
+    "bio": "個人簡介",
+    "timezone": "時區",
+    "date_format": "日期格式",
+    "no_apis": "還沒有註冊任何 API",
+    "stats": {
+      "title": "個人統計",
+      "apis_registered": "註冊的 API",
+      "favorite_apis": "收藏的 API", 
+      "total_downloads": "總下載量",
+      "reputation": "聲譽分數"
+    },
+    "badges": {
+      "title": "成就徽章",
+      "early_adopter": "早期採用者",
+      "contributor": "貢獻者",
+      "verified_dev": "認證開發者"
+    },
+    "skills": {
+      "title": "技能等級",
+      "api_design": "API 設計",
+      "documentation": "文檔撰寫",
+      "community": "社群貢獻"
+    },
+    "activities": {
+      "title": "近期活動",
+      "api_published": "發布了新的 API",
+      "api_favorited": "收藏了 API",
+      "achievement": "獲得成就"
+    }
+  },
+  "favorites": {
+    "title": "我的收藏",
+    "subtitle": "管理您收藏的 API，組織到不同的收藏夾中",
+    "search_placeholder": "搜尋收藏的 API...",
+    "all_categories": "全部分類",
+    "favorited_on": "收藏於",
+    "total_favorites_count": "共 {{total}} 個收藏",
+    "sort_by": {
+      "date_added": "收藏時間",
+      "name": "名稱", 
+      "rating": "評分",
+      "downloads": "下載量"
+    },
+    "collections": {
+      "default": "預設收藏",
+      "work": "工作相關",
+      "learning": "學習資源",
+      "personal": "個人專案",
+      "create_new": "新增收藏夾"
+    },
+    "stats": {
+      "total_favorites": "總收藏數",
+      "collections_count": "收藏夾數量", 
+      "average_rating": "平均評分",
+      "free_apis": "免費 API"
+    },
+    "actions": {
+      "remove_favorite": "已從收藏中移除",
+      "share": "分享功能開發中",
+      "create_collection": "建立收藏夾功能開發中"
+    },
+    "empty": {
+      "no_results": "沒有找到符合條件的收藏",
+      "no_favorites": "還沒有收藏任何 API",
+      "explore_apis": "探索 API"
+    }
+  },
+  "categories": {
+    "title": "API 分類",
+    "subtitle": "探索各種類別的 API 服務，找到最適合你專案需求的解決方案",
+    "total_apis": "總計 API",
+    "total_apis_suffix": "個",
+    "trending": "熱門分類",
+    "featured": "精選分類",
+    "placeholder": "搜尋分類..."
+  }
+}
